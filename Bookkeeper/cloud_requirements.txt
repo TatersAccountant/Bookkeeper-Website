@@ -1,0 +1,12 @@
+# Cloud Function Requirements
+# This is separate from the local requirements.txt
+# Includes Google Cloud specific dependencies
+
+functions-framework==3.5.0
+google-cloud-secretmanager==2.16.0
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.107.0
+gspread==6.1.0
+python-dotenv==1.0.0
+requests==2.31.0

@@ -1,0 +1,9 @@
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.107.0
+gspread==6.1.0
+reportlab==4.0.9
+python-dotenv==1.0.0
+openpyxl==3.1.5
+requests==2.31.0
+APScheduler==3.10.4
